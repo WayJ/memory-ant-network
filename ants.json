@@ -1,0 +1,8 @@
+{
+  "memory-0-0": "pi-agent框架层（Ant基类、MemoryAnt、MasterAnt）",
+  "memory-0-1": "网络架构层（LayerNetwork、路由分发、配置管理）",
+  "memory-0-2": "持久化工具层（文件读写、内存加载、权限配置）",
+  "memory-1-0": "pi-agent版本兼容性与API变化问题",
+  "memory-1-1": "并发读写与记忆状态同步问题",
+  "memory-1-2": "Bun与Node.js运行时差异问题"
+}
