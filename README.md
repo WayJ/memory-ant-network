@@ -96,11 +96,11 @@ console.log(status);
 
 ### 三层结构
 
-1. **主 Agent (Claude Code)**
+1. **主 Agent (Claude Code 等AI助手)**
    - 任务执行者
    - 不能直接访问记忆
 
-2. **桥梁蚂蚁 (MasterAnt)**
+2. ** MasterAnt **
    - 问题分解：复杂问题 → 多个子问题
    - 路由分发：分配给合适的记忆蚂蚁
    - 答案汇聚：整合多个蚂蚁的答案
@@ -108,7 +108,7 @@ console.log(status);
 3. **记忆矩阵 (3x3 Memory Units)**
    - 每个 pi-agent 维护一块记忆
    - 基于 memory.md 回答问题
-   - 纯粹性：空工具列表
+   - 纯粹性：简单工具列表（pi-agent）
 
 ### 文件结构
 
@@ -200,5 +200,4 @@ MIT
 
 ## 🔗 相关项目
 
-- [Vibe King](../../) - 主项目
 - [pi-agent-core](https://github.com/badlogic/pi-mono) - Agent 运行时
